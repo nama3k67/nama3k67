@@ -58,13 +58,14 @@ I'm a frontend engineer who ships production UIs end-to-end and can go full-stac
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
 
+<!--
 ---
 
 ### 🚀 Featured Project
 
 **[Portfolio Blog Platform](https://github.com/nama3k67/blog_ssr)** — my main showcase
 > A full-stack, bilingual (EN/VI) portfolio & blog platform built with **TanStack Start + React 19 (SSR)**, deployed on **Cloudflare Workers**, with **Drizzle ORM + Neon PostgreSQL**, **Clerk** auth, **Cloudflare R2** storage, and full **Vitest + Playwright** test coverage. Developed end-to-end with an AI-native workflow.
-
+-->
 ---
 
 ### 💼 Selected experience
